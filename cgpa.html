@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CGPA Calculator</title>
+  <link rel="stylesheet" href="C:\Users\moham\OneDrive\Desktop\cgpa calculator\cgpa.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>CGPA Calculator 🎓</h1>
+    <table id="subjectsTable">
+      <tr>
+        <th>Subject</th>
+        <th>Credits</th>
+        <th>Grade</th>
+      </tr>
+      <tr>
+        <td><input type="text" placeholder="Subject 1"></td>
+        <td><input type="number" min="1" value="3" class="credit"></td>
+        <td>
+          <select class="grade">
+            <option value="10">O</option>
+            <option value="9">A+</option>
+            <option value="8">A</option>
+            <option value="7">B+</option>
+            <option value="6">B</option>
+            <option value="0">U</option>
+          </select>
+        </td>
+      </tr>
+    </table>
+
+    <div class="buttons">
+      <button onclick="addSubject()">➕ Add Subject</button>
+      <button onclick="calculateCGPA()">🎯 Calculate CGPA</button>
+    </div>
+
+    <div id="result"></div>
+  </div>
+
+  <script src="C:\Users\moham\OneDrive\Desktop\cgpa calculator\cgpa.js"></script>
+</body>
+</html>
